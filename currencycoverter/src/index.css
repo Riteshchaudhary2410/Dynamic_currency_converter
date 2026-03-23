@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Optional: keep only minimal reset */
+body {
+  margin: 0;
+}
